@@ -1,0 +1,1 @@
+Documentação para entendimento do código
