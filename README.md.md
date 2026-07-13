@@ -8,17 +8,6 @@
 > 📌 **Este arquivo (`docs/README.md`) é o documento canônico da wiki.** O `README.md` da raiz
 > do repositório serve apenas como cartão de visitas no GitHub; toda a documentação técnica vive aqui.
 
-## Navegação da Wiki
-
-| Documento | Para quê serve |
-| --- | --- |
-| **[README.md](./README.md)** _(este arquivo)_ | Visão geral, propósito, público-alvo e referências externas. |
-| **[QUICKSTART.md](./QUICKSTART.md)** | Pré-requisitos, instalação e comandos do dia a dia (`ng serve`, `ng build`, `ng test`…). |
-| **[ARCHITECTURE.md](./ARCHITECTURE.md)** | Estrutura de diretórios, papel de cada camada e a stack tecnológica. |
-| **[CONTRIBUTING.md](./CONTRIBUTING.md)** | Guia prático para criar features, componentes, jogos e expandir a linha do tempo/exposição. |
-
----
-
 ## O que é o Museu Virtual da FACOM/UFU
 
 O Museu Virtual é uma **plataforma web** dedicada a **preservar, organizar e apresentar a história
