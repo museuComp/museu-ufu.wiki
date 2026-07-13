@@ -8,16 +8,6 @@
 > 📌 **Este arquivo (`docs/README.md`) é o documento canônico da wiki.** O `README.md` da raiz
 > do repositório serve apenas como cartão de visitas no GitHub; toda a documentação técnica vive aqui.
 
-| | |
-|---|---|
-| **Status** | ✅ Em desenvolvimento ativo |
-| **Versão** | 0.0.0 (pré-release) |
-| **Site de produção** | <https://museu.facom.ufu.br/home> |
-| **Repositório** | <https://github.com/museuComp/museu-ufu> |
-| **Stack principal** | Angular 19 · Firebase Firestore · Gov.br DS |
-
----
-
 ## Navegação da Wiki
 
 | Documento | Para quê serve |
