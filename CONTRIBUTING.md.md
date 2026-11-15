@@ -1,43 +1,50 @@
-## Canais e contatos
+## Contribuição de Ideias: via Issues
 
-Se tiver dúvidas, encontrar um bug ou querer propor uma melhoria antes de começar a implementar,
-use os canais abaixo:
-
-| Canal | Uso |
-| --- | --- |
-| **Issues do GitHub** | Reportar bugs, propor features, discutir alterações de arquitetura. |
-| **Notion do Projeto** | Acompanhar o planejamento e tarefas em andamento. |
-| **E-mail / Discord da equipe** | _(a preencher pelos mantenedores)_ |
-
-> Os mantenedores responsáveis pelo projeto estão definidos em `.github/CODEOWNERS`:
-> `@museuComp`, `@D-Salge` e `@salgeee`.
+Se você encontrou um problema ou tem ideias para evoluir o projeto, utilize a aba **Issues** do repositório para nos avisar.
+> Antes de abrir uma Issue, verifique se alguém já relatou o mesmo bug ou sugeriu a mesma ideia para evitar duplicidade.
+> Siga os modelos  pré-definidos e escolha o mais adequado para usa situação.
 
 ---
 
+### Reportando um Bug
+Ao encontrar um comportamento inesperado, crie uma issue incluindo:
+* Título claro e descritivo;
+* Passo a passo para reproduzí-lo: O que você fez até o erro acontecer?
+* Comportamento esperado vs. atual;
+* Ambiente (opcional): navegador, prints ou logs de erro (se aplicável).
+
+### Sugerindo Funcionalidades ou Melhorias
+Abra uma issue detalhando:
+* O contexto ou a necessidade por trás da ideia;
+* Como deveria funcionar (com exemplos se possível);
+* Quem se beneficiará com essa mudança?
+
+
 ## Antes de começar
 
-1. Garanta o ambiente rodando (ver [QUICKSTART.md](./QUICKSTART.md)): `npm install` e `ng serve`.
-2. Crie uma branch a partir da `main`:
+1. Garanta que o seu ambiente esteja rodando (ver [QUICKSTART.md](./QUICKSTART.md)): `npm install` e `ng serve`.
+2. Crie uma nova branch a partir de uma das seguintes branches (`main` ou `staging`)
    ```bash
-   git checkout -b feat/nome-curto-da-feature
+   git fetch origin
+   git checkout -b <nova-branch> origin/<branch-base>
    ```
-3. Use prefixos de branch/commit claros: `feat/`, `fix/`, `docs/`, `refactor/`, `test/`.
-4. Mantenha os PRs **pequenos e temáticos** — uma feature ou correção por PR.
+3. Mantenha os PRs de acordo com o que foi definito na task 
 
-### Convenção de commits — Conventional Commits
+### Convenção de branches e PRs — Conventional Commits
 
-O projeto adota o padrão [Conventional Commits](https://www.conventionalcommits.org/). Use o
-prefixo correto para que o histórico seja legível e para facilitar a geração de changelogs.
+O projeto adota o padrão [Conventional Commits](https://www.conventionalcommits.org/). Para fins de simplicidade reduzimos aos seguintes prefixos de convenção para que o histórico seja legível e para facilitar a geração de changelogs.
 
 | Prefixo | Quando usar | Exemplo |
 | --- | --- | --- |
-| `feat:` | Nova funcionalidade | `feat: adiciona card de disquetes na exposição` |
-| `fix:` | Correção de bug | `fix: corrige logout ao receber 401 no dashboard` |
-| `docs:` | Alterações apenas na documentação | `docs: atualiza guia de arquitetura` |
-| `refactor:` | Refatoração sem mudar comportamento | `refactor: extrai lógica de quiz para serviço` |
-| `test:` | Adiciona ou corrige testes | `test: adiciona spec do AuthService` |
-| `chore:` | Tarefas de manutenção (deps, config) | `chore: atualiza Angular para 19.2.13` |
-| `style:` | Formatação, espaços (sem mudar lógica) | `style: aplica editorconfig no shared/` |
+| `feature/` | Nova funcionalidade | `feature/modulo-noticias` |
+| `fix/` | Correção de bug | `fix/correcao-traducao-ingles` |
+| `docs/` | Alterações apenas na documentação | `docs/secao-contribuicao` |
+| `chore/` | melhorias, dependências e configurações | `chore/fluxo-criacao-noticias` |
+| `refactor/` | reescrita de código | `refactor/transloco-para-i18n |
+
+> Os nomes podem ser escritos de português (exceto código que deve ser obrigatoriamentem em inglês)
+
+> Para commits recomensamos que utilizem os conventional commits originais
 
 ## 1. Como criar uma nova funcionalidade (feature)
 
